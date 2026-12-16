@@ -1,0 +1,724 @@
+Exotic Haven — Third-party notices
+Photographs: source filenames, authors, licenses and modifications. Credits are factual and are not translated.
+CC BY / BY-SA photographs remain under their respective licenses; this notice does not relicense the game code.
+See the original URLs for downloadable originals and full license terms.
+
+typhochlaena_seladonia
+file: typhochlaena_seladonia.jpg
+title: Bertani 2012, Figures 22–27, adult female panel 22 (cropped)
+author: Rogério Bertani
+license: CC BY 4.0
+source: https://zenodo.org/records/940536
+license_url: https://creativecommons.org/licenses/by/4.0/
+caption: 实物照片 · 成体雌蛛；图22裁剪，未改颜色
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+grammostola_rosea
+file: grammostola_rosea.jpg
+title: Grammostola rosea 1.jpg
+author: Micha L. Rieser
+license: 署名授权（允许商用）
+source: https://commons.wikimedia.org/wiki/File:Grammostola_rosea_1.jpg
+license_url: https://commons.wikimedia.org/wiki/File:Grammostola_rosea_1.jpg#Licensing
+caption: 实物照片 · 雌性个体
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+chromatopelma_cyaneopubescens
+file: chromatopelma_cyaneopubescens.jpg
+title: Chromatopelma cyaneopubescens - female.jpg
+author: Micha L. Rieser
+license: 署名授权（允许商用）
+source: https://commons.wikimedia.org/wiki/File:Chromatopelma_cyaneopubescens_-_female.jpg
+license_url: https://commons.wikimedia.org/wiki/File:Chromatopelma_cyaneopubescens_-_female.jpg#Licensing
+caption: 实物照片 · 雌性个体
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+pterinochilus_murinus
+file: pterinochilus_murinus.jpg
+title: Pterinochilus murinus RCF.jpg
+author: Антимонов Сергей
+license: CC BY-SA 4.0
+source: https://commons.wikimedia.org/wiki/File:Pterinochilus_murinus_RCF.jpg
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+caption: 实物照片 · 橙红色型（RCF）
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+brachypelma_boehmei
+file: brachypelma_boehmei.jpg
+title: Brachypelma boehmei1.jpg
+author: Viki
+license: CC BY-SA 3.0
+source: https://commons.wikimedia.org/wiki/File:Brachypelma_boehmei1.jpg
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+caption: 实物照片 · 成体雌性
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+avicularia_purpurea
+file: avicularia_purpurea.jpg
+title: Avicularia purpurea female southern form ZK170.jpg
+author: original: R. C. West
+
+processed: P. Coxhead
+license: CC BY 3.0
+source: https://commons.wikimedia.org/wiki/File:Avicularia_purpurea_female_southern_form_ZK170.jpg
+license_url: https://creativecommons.org/licenses/by/3.0
+caption: 实物照片 · 成体雌性（南部型）
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+caribena_versicolor
+file: adult_caribena_versicolor_dorsal.jpg
+title: Caribena versicolor 2.jpg
+author: Viki (photographer); uploaded by Factumquintus (Wikimedia Commons)
+license: CC BY-SA 3.0
+source: https://commons.wikimedia.org/wiki/File:Caribena_versicolor_2.jpg
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+caption: 实物照片 · 成体雌蛛背面全身
+changes: 原图未改色；游戏内等比缩放。
+
+grammostola_pulchra
+file: grammostola_pulchra.jpg
+title: Grammostola pulchra (aka).jpg
+author: André Karwath aka Aka
+license: CC BY-SA 2.5
+source: https://commons.wikimedia.org/wiki/File:Grammostola_pulchra_(aka).jpg
+license_url: https://creativecommons.org/licenses/by-sa/2.5
+caption: 实物照片 · 参考个体，非游戏固定龄期
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+poecilotheria_metallica
+file: poecilotheria_metallica.jpg
+title: Adult Poecilotheria metallica Gooty Sapphire Ornamental.jpg
+author: B a y L e e ' s 8 Legged Art
+license: CC BY-SA 2.0
+source: https://commons.wikimedia.org/wiki/File:Adult_Poecilotheria_metallica_Gooty_Sapphire_Ornamental.jpg
+license_url: https://creativecommons.org/licenses/by-sa/2.0
+caption: 实物照片 · 参考个体，非游戏固定龄期
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+grammostola_pulchripes
+file: grammostola_pulchripes.jpg
+title: Grammostola pulchripes top view.jpg
+author: Snakecollector
+license: CC BY 2.0
+source: https://commons.wikimedia.org/wiki/File:Grammostola_pulchripes_top_view.jpg
+license_url: https://creativecommons.org/licenses/by/2.0
+caption: 实物照片 · 参考个体，非游戏固定龄期
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+monocentropus_balfouri
+file: reference_balfouri_female.jpg
+title: Zamani et al. 2025, Figure 23A (female panel, cropped and rotated)
+author: Přemysl Fabiánek (PF); Zamani et al. 2025
+license: CC BY 4.0
+source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12308207/
+license_url: https://creativecommons.org/licenses/by/4.0/
+caption: 实物照片 · 论文雌蛛；颜色随个体及光线变化
+changes: 仅裁剪与旋转，未改颜色
+
+acanthoscurria_geniculata
+file: reference_geniculata_female.jpg
+title: Acanthoscurria geniculata - female.jpg
+author: Micha L. Rieser
+license: 署名授权（允许商用）
+source: https://commons.wikimedia.org/wiki/File:Acanthoscurria_geniculata_-_female.jpg
+license_url: https://commons.wikimedia.org/wiki/File:Acanthoscurria_geniculata_-_female.jpg#Licensing
+caption: 实物照片 · 雌性个体
+changes: 适配手机缩小，未改颜色
+
+theraphosa_blondi
+file: theraphosa_blondi.jpg
+title: Theraphosa blondi 244516842.jpg
+author: Guillaume Delaitre
+license: CC BY 4.0
+source: https://commons.wikimedia.org/wiki/File:Theraphosa_blondi_244516842.jpg
+license_url: https://creativecommons.org/licenses/by/4.0
+caption: 实物照片 · 参考个体，非游戏固定龄期
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+lasiodora_parahybana
+file: lasiodora_parahybana.jpg
+title: Lasiodora parahybana 2009 G01.jpg
+author: George Chernilevsky
+license: Public domain
+source: https://commons.wikimedia.org/wiki/File:Lasiodora_parahybana_2009_G01.jpg
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+caption: 实物照片 · 参考个体，非游戏固定龄期
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+pelinobius_muticus
+file: pelinobius_muticus.jpg
+title: Pelinobius muticus Zoo Praha.jpg
+author: Matěj Baťha
+license: CC BY-SA 3.0
+source: https://commons.wikimedia.org/wiki/File:Pelinobius_muticus_Zoo_Praha.jpg
+license_url: https://creativecommons.org/licenses/by-sa/3.0
+caption: 实物照片 · 参考个体，非游戏固定龄期
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+tliltocatl_albopilosus
+file: tliltocatl_albopilosus.jpg
+title: Brachypelma.albopilosum.female.jpg
+author: Sarefo
+license: CC BY-SA 3.0
+source: https://commons.wikimedia.org/wiki/File:Brachypelma.albopilosum.female.jpg
+license_url: https://creativecommons.org/licenses/by-sa/3.0
+caption: 实物照片 · 参考个体，非游戏固定龄期
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+poecilotheria_subfusca
+file: poecilotheria_subfusca.jpg
+title: Poecilotheria subfusca.jpg
+author: Pawel W.
+license: CC BY-SA 3.0
+source: https://commons.wikimedia.org/wiki/File:Poecilotheria_subfusca.jpg
+license_url: https://creativecommons.org/licenses/by-sa/3.0
+caption: 实物照片 · 参考个体，非游戏固定龄期
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+melopoeus_hainanus
+file: melopoeus_hainanus.jpg
+title: Cyriopagopus hainanus.jpg
+author: Jokuyken15
+license: CC BY-SA 4.0
+source: https://commons.wikimedia.org/wiki/File:Cyriopagopus_hainanus.jpg
+license_url: https://creativecommons.org/licenses/by-sa/4.0
+caption: 实物照片 · 参考个体，非游戏固定龄期
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+poecilotheria_regalis
+file: poecilotheria_regalis.jpg
+title: Poecilotheria regalis.jpg
+author: Marc BRETHES
+license: CC BY-SA 3.0
+source: https://commons.wikimedia.org/wiki/File:Poecilotheria_regalis.jpg
+license_url: https://creativecommons.org/licenses/by-sa/3.0
+caption: 实物照片 · 参考个体，非游戏固定龄期
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+psalmopoeus_irminia
+file: psalmopoeus_irminia.jpg
+title: Psalmopoeus irminia 0041.jpg
+author: Rollopack
+license: CC BY-SA 3.0
+source: https://commons.wikimedia.org/wiki/File:Psalmopoeus_irminia_0041.jpg
+license_url: http://creativecommons.org/licenses/by-sa/3.0/
+caption: 实物照片 · 参考个体，非游戏固定龄期
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+omothymus_schioedtei
+file: reference_schioedtei_wild.jpg
+title: Omothymus schioedtei 66783526.jpg (cropped)
+author: Johannes Schuster
+license: CC BY 4.0
+source: https://commons.wikimedia.org/wiki/File:Omothymus_schioedtei_66783526.jpg
+license_url: https://creativecommons.org/licenses/by/4.0/
+caption: 实物照片 · 野外树栖个体，未注明性别与龄期
+changes: 裁剪突出蜘蛛，未改颜色
+
+brachypelma_hamorii
+file: brachypelma_hamorii.jpg
+title: ParcPhoenixVivarium.jpg
+author: Gossipguy
+license: CC0
+source: https://commons.wikimedia.org/wiki/File:ParcPhoenixVivarium.jpg
+license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+caption: 实物照片 · 参考个体，非游戏固定龄期
+changes: Displayed at a scaled size; see caption/title for existing crop or processing information. No exclusive rights claimed over the photograph.
+
+psalmopoeus_pulcher
+file: reference_pulcher_female.jpg
+title: Psalmopoeus pulcher female.jpg
+author: Brian Gratwicke
+license: CC BY 4.0
+source: https://commons.wikimedia.org/wiki/File:Psalmopoeus_pulcher_female.jpg
+license_url: https://creativecommons.org/licenses/by/4.0/
+caption: 实物照片 · 雌性个体，未注明成熟龄期
+changes: 适配手机压缩，未改颜色
+
+chilobrachys_natanicharum
+file: reference_electric_blue_female.jpg
+title: Chomphuphuang et al. 2023, Figure 1A (female panel, cropped)
+author: Narin Chomphuphuang, Zongtum Sippawat, Patipan Sriranan, Paveen Piyatrakulchai, Chaowalit Songsangchote
+license: CC BY 4.0
+source: https://doi.org/10.3897/zookeys.1180.106278
+license_url: https://creativecommons.org/licenses/by/4.0/
+caption: 实物照片 · 成体雌蛛；论文图1A
+changes: 仅裁剪，未改颜色
+
+Music: Darkest Child — Kevin MacLeod (incompetech.com)
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100783
+Recording unedited; loop playback and adjustable volume.
+
+===== assets/fonts/OFL.txt =====
+Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+===== assets/fonts/lxgw/OFL.txt =====
+Copyright 2021-2026 LXGW (https://github.com/lxgw/LxgwWenKai-Screen)
+Copyright 2021-2026 LXGW (https://github.com/lxgw/LxgwWenKai), with Reserved Font Name '霞鹜', '霞鶩', '落霞孤鹜', '落霞孤鶩' and 'LXGW'. [ADDITIONAL PERMISSION] The Reserved Font Names '霞鹜', '霞鶩', '落霞孤鹜', '落霞孤鶩' and 'LXGW' may continue to be used in Modified Versions recompiled from the Original Version, without modifications to the font source code; or in Modified Versions subsetted or converted to other formats (e.g., WOFF/WOFF2) solely for web font delivery, provided such Modified Versions are not made available as installable desktop fonts (e.g., on mainstream platforms like Google Fonts, or third-party non-commercial platforms recognized by the author @lxgw; other web font platforms please contact the author @lxgw for confirmation).
+Copyright 2022-2026 LXGW (https://github.com/lxgw/LxgwWenKaiGB), with Reserved Font Name '霞鹜', '霞鶩', '落霞孤鹜', '落霞孤鶩' and 'LXGW'. [ADDITIONAL PERMISSION] The Reserved Font Names '霞鹜', '霞鶩', '落霞孤鹜', '落霞孤鶩' and 'LXGW' may continue to be used in Modified Versions recompiled from the Original Version, without modifications to the font source code; or in Modified Versions subsetted or converted to other formats (e.g., WOFF/WOFF2) solely for web font delivery, provided such Modified Versions are not made available as installable desktop fonts (e.g., on mainstream platforms like Google Fonts, or third-party non-commercial platforms recognized by the author @lxgw; other web font platforms please contact the author @lxgw for confirmation).
+Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+===== assets/fonts/noto-serif/OFL.txt =====
+Copyright 2012 Google Inc. All Rights Reserved.
+
+This Font Software is licensed under the SIL Open Font License,
+Version 1.1.
+
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font
+creation efforts of academic and linguistic communities, and to
+provide a free and open framework in which fonts may be shared and
+improved in partnership with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply to
+any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software
+components as distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to,
+deleting, or substituting -- in part or in whole -- any of the
+components of the Original Version, by changing formats or by porting
+the Font Software to a new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed,
+modify, redistribute, and sell modified and unmodified copies of the
+Font Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components, in
+Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the
+corresponding Copyright Holder. This restriction only applies to the
+primary font name as presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created using
+the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+===== assets/habitat/real_soil/LICENSE.txt =====
+Forest Ground 05 — Poly Haven
+CC0-1.0, commercial use allowed.
+https://polyhaven.com/a/forest_ground_05
+https://polyhaven.com/license
+Original 2k diffuse/normal/roughness downloads unchanged.
+Not a claim of pure coconut coir photography.
+{'Charlotte Baglioni': 'All'}
+
+
+===== assets/habitat/real_soil/SOURCE.json =====
+{
+  "asset": "Forest Ground 05",
+  "source": "https://polyhaven.com/a/forest_ground_05",
+  "license": "CC0-1.0",
+  "authors": {
+    "Charlotte Baglioni": "All"
+  },
+  "files": {
+    "albedo": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_05/forest_ground_05_diff_2k.jpg",
+      "sha256": "5a626d6512200a868a0c03bad046076ff07c60ab8ead6f4af9d5fa82c1bc09c6"
+    },
+    "normal": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_05/forest_ground_05_nor_gl_2k.jpg",
+      "sha256": "55f8c6675c20c69da33c6daa2052580746996441feae3de53c9b720b3b4fcc49"
+    },
+    "roughness": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_05/forest_ground_05_rough_2k.jpg",
+      "sha256": "bcdd40daf7b4aee111b4f8f331dafde8a07efb1d2fb05c35ac39db5cd3f7910f"
+    }
+  },
+  "use": "Granular substrate appearance reference, not photographed pure coconut coir."
+}
+
+
+===== assets/habitat/real_wood/LICENSE.txt =====
+Bark Willow — Poly Haven
+License: CC0-1.0 (public-domain dedication)
+Source: https://polyhaven.com/a/bark_willow
+License information: https://polyhaven.com/license
+Photography: Dimitrios Savva
+Processing: Dario Barresi
+Color, OpenGL normal and roughness originals are retained unchanged.
+Downloaded for offline inclusion; the game does not call the Poly Haven API.
+The curved mesh is original Arachrealm procedural geometry, not a scanned log.
+
+
+===== assets/habitat/real_wood/SOURCE.json =====
+{
+  "asset": "Bark Willow",
+  "source": "https://polyhaven.com/a/bark_willow",
+  "license": "CC0-1.0",
+  "photography": "Dimitrios Savva",
+  "processing": "Dario Barresi",
+  "usage": "Offline original photo-based PBR material; no runtime requests",
+  "files": [
+    {
+      "file": "bark_willow_albedo.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_willow/bark_willow_diff_2k.jpg",
+      "bytes": 3154082,
+      "sha256": "d87e97687eb0abd61031161f2895ab7eafc241c850380e978d011ef98a45a67b"
+    },
+    {
+      "file": "bark_willow_normal.png",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/bark_willow/bark_willow_nor_gl_2k.png",
+      "bytes": 23991171,
+      "sha256": "ade373b9eb2ccb303c51b82cf438db2c236a6d55e0cfb9fefc9c43e549df4d75"
+    },
+    {
+      "file": "bark_willow_rough.png",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/bark_willow/bark_willow_rough_1k.png",
+      "bytes": 2311722,
+      "sha256": "14d001fc51e10f0ae37e5eafa71d39ff909d4fd8de476a65889757b767dbe3b0"
+    }
+  ]
+}
+
+
+===== assets/ui/backgrounds/SOURCE.md =====
+# 古木菜单背景
+
+ancient-wood-v1.png：2026-11-08 通过内置 image_gen 生成，非实拍；仅用于2D主页/菜单背景，不替代游戏里的3D动物或造景。原文件保留在Codex生成目录，项目使用本目录副本。不含外部品牌或转载照片。
+
+提示词：
+Use case: photorealistic-natural. Asset type: full-screen portrait game menu background, 9:16 vertical composition. Create a richly detailed photographic-looking close view of ancient weathered forest wood and tangled roots, dark coffee brown bark with deep irregular fissures, patches of small ferns, tiny moss plants and delicate seedlings growing from crevices. Realistic thin disordered silver-white tarantula silk sheets and threads spanning actual bark fissures and roots, with a few denser wisps along the upper-right and lower-left corners, visibly anchored to wood; no orb webs, no geometric radial spokes. Mood primeval, ancient, intimate forest-floor microhabitat, restrained warm brown and deep moss green, softly lit with filtered warm light. Center 60 percent should be relatively quiet dark weathered bark, suitable behind readable cream menu cards. Keep fine bark texture and small plants visible around all edges. No modern furniture, planks, shelves, smooth wood grain, acrylic, glass, terrarium, spiders, animals, skulls, labels, typography, borders, interface, watermarks or logos. This is only the environmental bitmap backdrop, not a screenshot of a game.
+
+
+===== assets/ui/icons/LICENSE.txt =====
+MIT License
+
+Copyright (c) 2020-2026 Paweł Kuna
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Camera icon: original Arachrealm vector drawing, 2026; CC0-1.0.
+
+2026-11-08: calendar.svg, shop.svg, backpack.svg are original Arachrealm project vector icons, authored to match the existing stroke interface. Commercial use in this project is permitted. No third-party logos.
+
+
+===== assets/ui/rewards/SOURCE.txt =====
+Original Arachrealm inventory vector icons, authored in project code. No external image assets or purchases.
+
+2026-11-08: rock_hide, cork_hide, skull_hide, stone_bowl, ceramic_bowl, acrylic_bowl, branch, slate, ebony_trim SVG pictograms are original project code. Commercial use within Arachrealm is permitted; no third-party logos or external artwork. Corresponding procedural meshes live in scripts/shop_props.gd. Research references and reused original material provenance: docs/shop-expansion/README.md.
+
+
+===== assets/ui/workshop/SOURCES.md =====
+# 素材来源
+
+2026-11-08通过OpenAI内置image_gen为本项目生成。无购买、第三方下载照片或商标。按工具适用条款使用，不错误标注为CC0。用户截图仅参考，不嵌入游戏。
+
+|文件|内容|生成任务|
+|---|---|---|
+|room-v3.png|室内工作室背景|exec-17a27855-2db1-4fe7-a4b2-1b6810e0d3d0|
+|logo.png|蛛域木刻标题|exec-fb793f86-6368-49cc-b7d7-1d791c754fb9|
+|plaque.png|无字木牌|exec-9cf90ace-8e8a-4bbe-91ba-43af67a6b786|
+|tag.png|无字吊牌|exec-0bbc2c48-4a9d-487c-b02e-adc03ba6c45f|
+|disc.png|无字圆木|exec-375ec63c-5555-4a39-9990-f7c410721db4|
+|drawers.png|抽屉和空白铜牌|exec-43c06f51-35fa-4820-a147-3805864002ce|
+|paper.png|纸张纹理|exec-3e53075e-0e28-48e8-90bb-04f33034ce6f|
+|wood-panel.png|通用木框|exec-f62da9b2-ffc4-4a94-9cd1-cc75c946b60b|
+
+room.png和room-v2.png为未启用过程方案。文字及多数图标由控件叠加；图标沿用项目已有许可资源，字体沿用assets/fonts来源与OFL记录。
+
+
+===== Rock Wall 06 =====
+{
+  "title": "Rock Wall 06",
+  "source": "https://polyhaven.com/a/rock_wall_06",
+  "authors": [
+    "Dario Barresi",
+    "Dimitrios Savva"
+  ],
+  "license": "CC0 1.0",
+  "license_url": "https://polyhaven.com/license",
+  "usage": "Existing 1K diffuse, normal, roughness and displacement textures; geometry uses displacement.",
+  "files": {
+    "albedo.jpg": "6ff65957b03151c25c7a525c78a80041426ed828ec7624c7eed7d832407da42a",
+    "normal.jpg": "d083f6456b28f8ceffc0866e9949b2d4315e5f9a7e6bc4ce58e0079cc59693ba",
+    "height.jpg": "fdb7de4cfa969b56dda5a23a685e56ea37dcdd2523eb8446adb8cdb7fc505969",
+    "roughness.jpg": "cc0847db6f7c34d41d3219f3d9fcdebb85bb8eaff7ee91f850a0546588cf13ef"
+  }
+}
+
+Caribena versicolor dorsal photograph (replacement)
+file: assets/species/photos/adult_caribena_versicolor_dorsal.jpg
+author: Viki (photographer); uploaded by Factumquintus (Wikimedia Commons)
+title: Caribena versicolor 2.jpg
+source: https://commons.wikimedia.org/wiki/File:Caribena_versicolor_2.jpg
+license: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+changes: Original image file unchanged; displayed with proportional scaling. The image remains under CC BY-SA 3.0. Previous Julia Neumeier photograph and its credit remain retained above.
+
+Legacy bundled photograph (not used by the current species page)
+file: adult_caribena_versicolor.jpg
+author: Julia Neumeier, Germany
+source: https://commons.wikimedia.org/wiki/File:Caribena_versicolor-w-1.jpg
+license: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+
+
+===== Additional project-generated artwork provenance =====
+The room backgrounds base-room-v4.png and gothic-room-v4.png, folio paper/leather/book art and item illustrations were generated for this project with OpenAI image_gen, then edited/composited as documented in the packaged SOURCE.json records. They are generated illustrations, not photographs. No claim of CC0 licensing or exclusive third-party copyright is made for generated output.
+Source records: assets/ui/spatial_home/SOURCE.json; assets/ui/folio/SOURCE.json.
+The workshop and ancient-wood menu illustrations were likewise generated for this project with image_gen in November 2026. These are not downloaded commercial product photographs. User reference screenshots are not distributed as assets.
+Procedural spider/habitat geometry, the hollow skull hide generated by tools/bake_bone_skull.py, the wooden room surfaces, and the simple feeding/water/tap sound effects were created in project code. This provenance statement does not replace licenses for the attributed photographs, fonts, Tabler icons, Poly Haven textures, Darkest Child music, or the engine and its dependencies.
